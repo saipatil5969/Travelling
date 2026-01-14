@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Gallery</title>
+    <link rel="icon" href="photo/logo.png" />
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        font-family: Arial, sans-serif;
+        background-color: rgb(231, 231, 231);
+      }
+      .gallary-name{
+        width: 100%;
+        height: 45px;
+        background-color: rgb(40, 134, 181);
+      }
+      .G_name{
+          color: #fff;
+          font-size: x-large;
+          text-align: center;
+          position: absolute  ;
+          font-family: 'Times New Roman', Times, serif;
+          margin: 10px 0 0 1%;
+          text-decoration: underline;
+      }
+      .home-logo{
+        height: 35px;
+        width: auto;
+        margin: 4px 0 0 5%;
+        cursor: pointer;
+      }
+
+      .image-gallery {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+
+      .image-box {
+        position: relative;
+        width: 350px;
+        height: 230px;
+        margin: 10px;
+        overflow: hidden;
+      }
+
+      .image-box img {
+        max-width: 100%;
+        height: auto;
+        display: block;
+        transition: transform 0.3s;
+      }
+
+      .image-box:hover img {
+        transform: scale(1.1);
+      }
+
+      .modal {
+        display: none;
+        position: fixed;
+        z-index: 1;
+        padding-top: 30px;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+        overflow: auto;
+        background-color: rgba(0, 0, 0, 0.9);
+      }
+
+      .modal-content {
+        display: block;
+        margin: 0 auto;
+        max-width: 90%;
+        max-height: 90%;
+      }
+
+      .close {
+        color: #fff;
+        position: absolute;
+        top: 1.5%;
+        right: 3%;
+        font-size: 40px;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="gallary-name">
+      <img onclick="openNewFile1('file1')" src="photo/home logo.png" alt="logo" class="home-logo">
+        <strong class="G_name">Gallary:</strong>
+    </div>
+    <div class="image-gallery">
+      <div class="image-box">
+        <img
+          src="https://upload.wikimedia.org/wikipedia/commons/a/ab/Shivneri_Fort5_by_Bajirao_Nawale.jpg"
+          alt="Image 1"
+        />
+      </div>
+      <div class="image-box">
+        <img
+          src="https://2.bp.blogspot.com/-lAyKqUguPOQ/WYwHfDWJxUI/AAAAAAAADBw/eartyhClyRIiOt3v4W5PWDilYsempaW2ACLcBGAs/s1600/925873731s.jpg"
+          alt="Image 2"
+        />
+      </div>
+
+      <div class="image-box">
+        <img
+          src="https://bhatkantiholidays.com/wp-content/uploads/2020/10/Shivneri-Fort-3.jpg"
+          alt="Image 1"
+        />
+      </div>
+      <div class="image-box">
+        <img
+          src="https://3.bp.blogspot.com/-_fb6AtI1qys/VlQgExpk5jI/AAAAAAAAERw/70DMgT-glik/s1600/IMG_3180.JPG"
+          alt="Image 2"
+        />
+      </div>
+
+      <div class="image-box">
+        <img
+          src="https://i.pinimg.com/originals/b5/96/21/b596212ddcdf3f5a6d4945d340639dd3.jpg"
+          alt="Image 2"
+        />
+      </div>
+
+      <div class="image-box">
+        <img
+          src="https://e0.pxfuel.com/wallpapers/626/1014/desktop-wallpaper-raigad-and-near-raigad-fort.jpg"
+          alt="Image 2"
+        />
+      </div>
+      <div class="image-box">
+        <img
+          src="https://upload.wikimedia.org/wikipedia/commons/1/10/Pratapgad-Satara-Maharashtra-O0A0951.jpg"
+          alt="Image 2"
+        />
+      </div>
+      <div class="image-box">
+        <img src="https://static.toiimg.com/photo/58592129.cms" alt="Image 2" />
+      </div>
+      <div class="image-box">
+        <img
+          src="https://kevinstandagephotography.files.wordpress.com/2017/03/ksp_2271.jpg?w=890"
+          alt="Image 2"
+        />
+      </div>
+      <div class="image-box">
+        <img
+          src="https://upload.wikimedia.org/wikipedia/commons/9/9a/Janjira_Fort_Front_View.jpg"
+          alt="Image 2"
+        />
+      </div>
+      <div class="image-box">
+        <img
+          src="https://www.tripiwiki.com/images/places/uploads/Janjira-Fort22478.jpg"
+          alt="Image 2"
+        />
+      </div>
+      <div class="image-box">
+        <img
+          src="https://t3.ftcdn.net/jpg/03/62/78/04/360_F_362780449_BU1NTRR1YL9IB4NAaQi71tmEdSOvDgxF.jpg"
+          alt="Image 2"
+        />
+      </div>
+      <div class="image-box">
+        <img
+          src="https://upload.wikimedia.org/wikipedia/commons/5/5b/Samadhi_Of_Tanaji_Malusare.jpg"
+          alt="Image 2"
+        />
+      </div>
+      <div class="image-box">
+        <img
+          src="https://upload.wikimedia.org/wikipedia/commons/a/af/Lohagad_Fort1_by_Bajirao_Nawale.jpg"
+          alt="Image 2"
+        />
+      </div>
+      <div class="image-box">
+        <img
+          src="https://e0.pxfuel.com/wallpapers/461/54/desktop-wallpaper-rajgad-raigad-fort.jpg"
+          alt="Image 2"
+        />
+      </div>
+      <div class="image-box">
+        <img
+          src="https://www.mtdc.co.in/wp-content/uploads/2013/09/925861563s.jpg"
+          alt="Image 2"
+        />
+      </div>
+      <div class="image-box">
+        <img
+          src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/BajiPrabhu_Statue_Panhalgad.jpg/2560px-BajiPrabhu_Statue_Panhalgad.jpg"
+          alt="Image 2"
+        />
+      </div>
+      <div class="image-box">
+        <img
+          src="https://thumbs.dreamstime.com/b/panhala-fort-also-known-as-panhalgad-panhalla-literally-home-serpents-x-located-panhala-kilometres-259157538.jpg"
+          alt="Image 2"
+        />
+      </div>
+      <div class="image-box">
+        <img
+          src="https://alchetron.com/cdn/battle-of-pavan-khind-c6271e9e-1965-4f56-bac6-39397cfad76-resize-750.jpeg"
+          alt="Image 2"
+        />
+      </div>
+      <div class="image-box">
+        <img
+          src="https://www.seawatersports.com/img/newimage/places/vishalgad-fort.png"
+          alt="Image 2"
+        />
+      </div>
+      <div class="image-box">
+        <img
+          src="https://www.shutterstock.com/image-photo/kolhapur-maharashtra-india-march-26-260nw-2142090701.jpg"
+          alt="Image 2"
+        />
+      </div>
+    </div>
+
+    <div id="imageModal" class="modal">
+      <span class="close" id="closeModal">&times;</span>
+      <img class="modal-content" id="modalImage" />
+    </div>
+
+    <script>
+      const imageBoxes = document.querySelectorAll(".image-box");
+      const modal = document.getElementById("imageModal");
+      const modalImage = document.getElementById("modalImage");
+      const closeModal = document.getElementById("closeModal");
+
+      imageBoxes.forEach((imageBox, index) => {
+        const imgURL = imageBox.querySelector("img").src;
+        imageBox.addEventListener("click", function () {
+          modal.style.display = "block";
+          modalImage.src = imgURL;
+        });
+      });
+
+      closeModal.onclick = function () {
+        modal.style.display = "none";
+      };
+
+      window.onclick = function (event) {
+        if (event.target === modal) {
+          modal.style.display = "none";
+        }
+      };
+      function openNewFile1() {
+        var url = "index.html";
+        window.open(url, "_self");
+      }
+    </script>
+  </body>
+</html>

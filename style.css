@@ -1,0 +1,509 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body {
+  background-color: #fff;
+  background-size: cover;
+  background-position: center;
+}
+
+.nav-bar {
+  width: 100%;
+  margin-top: -59.9px;
+  height: 70px;
+  backdrop-filter: blur(50px);
+  background: #3a5671;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  position: fixed;
+  z-index: 1000;
+}
+
+.logo {
+  width: 60px;
+  position: absolute;
+  top: 4px;
+  left: 10%;
+}
+
+ul {
+  display: flex;
+  list-style: none;
+}
+
+.links {
+  float: right;
+  margin-right: 7%;
+}
+
+a:hover {
+  color: rgb(255, 123, 0);
+}
+
+ul li a {
+  position: relative;
+  color: #fff;
+  font-size: 100%;
+  padding: 5px 0;
+  text-decoration: none;
+  margin: 0 10px 0 15px;
+}
+
+ul li a::before {
+  position: absolute;
+  content: "";
+  left: 0;
+  bottom: 0%;
+  height: 2px;
+  width: 100%;
+  background: #fff;
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 0.4s linear;
+}
+
+ul li a:hover::before {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
+.cut-btn {
+  color: #fff;
+  font-size: 1.4rem;
+  cursor: pointer;
+  display: none;
+  margin: 0px 30px 0 0;
+}
+
+.logo:hover {
+  scale: 0.9;
+}
+
+.logo:active {
+  scale: 1;
+}
+
+/* DROPDOWN MENU */
+.down_menu {
+  display: none;
+  position: absolute;
+  right: 2rem;
+  top: 74px;
+  height: 0;
+  width: 200px;
+  background-color: #3a5671c4;
+  list-style: none;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: height 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+li a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.down_menu.open {
+  height: 240px;
+}
+
+.down_menu li {
+  padding: 0.6rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform: scaleX();
+}
+
+
+/* MAHARASHTRA IMAGE CSS */
+.maha-img {
+  height: auto;
+  width: 90%;
+  display: block;
+  margin: 60px auto 0 auto;
+}
+
+.map_img {
+  width: 80%;
+  display: block;
+  margin: 0px 0px 0px 10%;
+}
+
+/* BIOGRAPHY CSS */
+.bio {
+  background-color: rgb(255, 196, 0);
+  font-family: Arial, Helvetica, sans-serif;
+  padding: 5px;
+  margin: 10px 0px 0px 0px;
+  color: #000;
+  width: 41%;
+}
+
+.personalinfo {
+  width: 65%;
+  height: auto;
+  margin: 0;
+}
+
+h3 {
+  margin: 0 auto;
+  padding: 9px 20%;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+
+.horizontal-line {
+  width: 100%;
+  margin: 2% auto;
+  border-top: 1.5px solid #000;
+}
+
+.personalinfo {
+  width: 90%;
+}
+
+.main-name {
+  width: 100%;
+  display: flex;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+
+.fname {
+  padding: 7px 0 3px 2%;
+}
+
+.name {
+  font-family: sans-serif;
+  margin: 0 0 0 35%;
+}
+
+#main-biography2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: auto;
+  background-color: blueviolet;
+}
+
+
+#wrapper {
+  margin: 0px 15px 0px 25px;
+  width: 95%;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.bio-img {
+  max-width: 20%;
+  float: right;
+  margin: 0px 50px 0px 0px;
+  padding: 0 0px 0 10px;
+}
+
+.text-box {
+  color: #000000;
+}
+
+.text-box h2 {
+  font-size: 24px;
+  font-family: Arial, Helvetica, sans-serif;
+  width: 30%;
+  padding-bottom: 8px;
+  color: #ff8000;
+  text-decoration: underline;
+}
+
+.text-box p {
+  font-size: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+#main1 {
+  background-color: #024e65;
+  height: 50px;
+  width: 100%;
+  margin-top: 10px;
+  display: flex;
+}
+
+#main {
+  background-color: #063945;
+  max-width: 100%;
+  height: auto;
+}
+
+.font-div {
+  max-width: 85%;
+  height: auto;
+  border-radius: 10px;
+  background-color: #060606;
+  margin-left: 7.5%;
+  justify-content: center;
+  align-content: center;
+  margin-top: 30px;
+}
+
+h2 {
+  width: 90%;
+  color: #ffa500;
+  padding: 10px 0px 0px 10px;
+  font-family: "Times New Roman", Times, serif;
+  text-decoration: underline;
+}
+
+h1 {
+  font-weight: 800;
+  position: relative;
+  font-size: 26px;
+  color: white;
+  text-shadow: 2px 1.5px #e67817;
+  letter-spacing: 1.2px;
+  text-align: center;
+  padding-top: 40px;
+}
+
+#home-logo {
+  height: 35px;
+  width: 35px;
+  margin: 8px 0px 0px 15px;
+  cursor: pointer;
+}
+
+.ptag {
+  width: 90%;
+  height: auto;
+  margin-left: 5%;
+  font-family: Georgia, "Times New Roman", Times, serif;
+  margin-top: 40px;
+}
+
+.birth-line {
+  color: #ff6b01;
+  font-size: 18px;
+  margin-top: 10px;
+}
+
+.locat {
+  color: #fff;
+  margin-top: 10px;
+}
+
+.his_line {
+  color: #ffffff;
+  font-family: Georgia, "Times New Roman", Times, serif;
+}
+
+.gallary {
+  width: 100%;
+  height: 1000px;
+  border: 2px solid red;
+  display: flex;
+  justify-content: center;
+}
+
+/*  shivneri gallary  */
+.image-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.image-box {
+  position: relative;
+  width: 290px;
+  height: 170px;
+  margin: 10px;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.image-box img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  transition: transform 0.3s;
+}
+
+.image-box:hover img {
+  transform: scale(1.1);
+}
+
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1;
+  padding-top: 30px;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgba(0, 0, 0, 0.9);
+}
+
+.modal-content {
+  display: block;
+  margin: 0 auto;
+  max-width: 90%;
+  max-height: 90%;
+}
+
+.close {
+  color: #fff;
+  position: absolute;
+  top: 1.5%;
+  right: 3%;
+  font-size: 40px;
+  cursor: pointer;
+}
+
+.hori-line {
+  width: 100%;
+  border: 1px solid black;
+  margin: 0.6% auto;
+}
+
+/* //\/\/\/\/\/\/\/\/\/\/\\/\/\/\/\/\/\/\/       FONT NAME CSS  \/\/\/\/\/\/\/\/\/\/\/ */
+
+.font-line1 {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  margin-left: 3%;
+}
+
+.fontnamedivleft {
+  text-align: left;
+  width: 200px;
+}
+
+.fontnamedivmiddle {
+  text-align: left;
+  width: 200px;
+
+}
+
+.fontnamedivright {
+  text-align: left;
+  margin-right: 80px;
+  width: 200px;
+
+}
+
+.main-name {
+  color: #ff1100;
+}
+
+.main-name2 {
+  color: #ff6b01;
+  font-size: x-large;
+  text-decoration: underline;
+  cursor: pointer;
+  margin-left: 6%;
+}
+
+.main-name2:hover {
+  color: blue;
+}
+
+.font-line2 {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  margin-left: 3%;
+}
+
+/* RAIGAD FONT page  CSS */
+.tag {
+  color: #ff8000;
+}
+
+.history {
+  color: #fff;
+}
+
+.font-name {
+  display: flex;
+  border: 2px solid red;
+}
+
+.shivneri_div {
+  /* display: inline-block; */
+  margin: 5px;
+  box-shadow: rgb(255, 168, 6) 0px 20px 30px -10px;
+  height: 190px;
+  width: 155px;
+  background-color: rgb(255, 255, 255);
+  border-radius: 10px;
+  border: 2px solid red;
+}
+
+.shivneri_img {
+  height: 147px;
+  width: auto;
+  margin: 7px 0px 0px 12px;
+  border-radius: 5px;
+
+}
+
+#siv-name {
+  color: #000000;
+  position: absolute;
+  text-decoration: none;
+  margin: 160px 0px 0px -120px;
+  cursor: pointer;
+  border: 1px solid;
+
+}
+
+#siv-name:hover {
+  color: #f80000;
+}
+
+/*  /\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\  Scroll Bar /\/\/\/\/\/\//\\//\/\/\/\/\/\/\/\*/
+/* Styles for the scrollable container */
+.scrolldiv {
+  max-width: 85%;
+  overflow-x: auto;
+  white-space: nowrap;
+  justify-content: center;
+  padding: 0 15px 0 15px;
+  position: relative;
+  margin: 0 auto;
+}
+
+.item {
+  width: 130px;
+  height: 160px;
+  display: inline-block;
+  vertical-align: top;
+  padding: 6px;
+  border: 1px solid #f70303;
+  border-radius: 5px;
+  background-color: #fff;
+  margin: 0 8px 0 0;
+}
+
+.item img {
+  width: 110px;
+  height: 110;
+  margin: 0 0 2px 3px;
+  border-radius: 5px;
+  background-color: #fff;
+}
+
+.item p {
+  color: #ff8800;
+  cursor: pointer;
+  font-size: 17px;
+  text-align: center;
+  text-decoration: underline;
+}
+
+.item p:hover {
+  color: blue;
+}

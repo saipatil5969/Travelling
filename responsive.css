@@ -1,0 +1,203 @@
+@media screen and (max-width: 940px) {
+  .bio {
+    background-color: rgb(255, 196, 0);
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 5px;
+    margin: 10px 0px 0px 0px;
+    font-size: 20px;
+    color: #000000;
+    width: 55%;
+  }
+
+  .navbar {
+    width: 100%;
+    margin-top: 38px;
+    height: 50px;
+    backdrop-filter: blur(50px);
+    background: #3a5671;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+  }
+
+  .maha-img {
+    height: auto;
+    width: 90%;
+    display: block;
+    margin: 0px auto 0 30px;
+  }
+
+  .map_img {
+    width: 100%;
+    display: block;
+    margin: 0px 0px 0px 0px;
+  }
+
+  .logo {
+    top: 12px;
+  }
+
+  ul {
+    top: 200px;
+  }
+}
+.font_name{
+  display: flex;
+}
+
+
+@media screen and (max-width: 680px) {
+  .navbar {
+    width: 100%;
+    margin-top: 38px;
+    height: 50px;
+    backdrop-filter: blur(50px);
+    background: #3a5671;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+  }
+  .vav-bar{
+    height: 50px;
+  }
+
+  .nav-bar .links {
+    display: none;
+  }
+
+  .nav-bar .cut-btn {
+    display: block;
+    margin: 20px 35px 0px 0px ;
+  }
+
+  .down_menu {
+    display: block;
+    top: 50px;
+  }
+
+  .logo {
+    width: 50px;
+    top: 19px;
+  }
+
+  .maha-img {
+    height: auto;
+    width: 100%;
+    display: block;
+    margin: 0px auto 0px 0px;
+  }
+
+  .map_img {
+    width: 100%;
+    display: block;
+    margin: 0px 0px 0px 0px;
+  }
+
+  .bio {
+    background-color: rgb(255, 196, 0);
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 5px;
+    margin: 10px 0px 0px 0px;
+    font-size: 17px;
+    color: #000000;
+    width: 75%;
+  }
+
+  .main-name {
+    display: flex;
+    font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  }
+  .main1 h2{
+    width: 100%;
+  }
+
+  .personalinfo {
+    width: 70%;
+    height: auto;
+    margin: 0;
+  }
+
+  .horizontal-line {
+    margin: 10px auto;
+    border-top: 2px solid #000;
+    width: 100%; 
+
+  }
+  .personalinfo{
+    width: 95%;
+  }
+ 
+  .fname {
+    font-size: 15px;
+  }
+
+  .name {
+    font-size: 15px;
+    margin: 0 0 0 200px;
+    width: 500px;
+  }
+
+  #wrapper {
+    margin: 0px 0px 0px 15px;
+    width: 95%;
+    font-family: sans-serif;
+  }
+
+  .bio-img {
+    max-width: 200px;
+    margin: 0px 10px 0px 5px;
+  }
+
+  .text-box {
+    color: #000000;
+    font-size: 10px;
+  }
+
+  .text-box h2 {
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    width: 95%;
+    padding-bottom: 7px;
+    color: #ff8000;
+    text-decoration: underline;
+  }
+
+  .text-box p {
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+  }
+
+  /* font name css */
+  .font-line1{
+    width: 100%;
+    justify-content: space-between;
+    gap: 13px;    
+    margin-left: -1px;
+    font-size: 12px;
+    padding: 5px 0 5px 0;
+  }
+  .font-line2{
+    width: 100%;
+    font-size: 12px;
+    margin-left: -1px;
+    padding: 5px 0 5px 0;
+  }
+ .main-name2{
+    font-size: 16px;
+    justify-content: space-between;
+ }
+ .fontnamedivleft{
+  width: 33.33%;
+ }
+.fontnamedivmiddle{
+  width: 30.33%;
+  justify-content: left;
+ }
+ .fontnamedivright{
+  width: 30.33%;
+  margin-right: -1px;
+  justify-content: left;
+
+ }
+
+}
